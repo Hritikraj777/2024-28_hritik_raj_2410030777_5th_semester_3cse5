@@ -17,7 +17,7 @@ This repository contains my internship report, presentation, and completion cred
 | **Programme** | B.Tech CSE (AI/ML), Batch 2024–2028 |
 | **Internship Domain** | IoT Cloud Engineer |
 | **Duration** | 8 Weeks (April 2026 – June 2026) |
-| **GitHub** | @hrithik-cse |
+| **GitHub** | https://github.com/Hritikraj777 |
 
 ---
 
